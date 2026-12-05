@@ -131,7 +131,7 @@
     title="Top Languages"
     width="445px" 
     style="padding-right: 1000px;" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarasoliv&theme=jolly&show_icons=true&hide_border=true&layout=compact&include_all_commits=true&cache_seconds=1800" 
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=sarasoliv&layout=compact&langs_count=5&theme=jolly" 
     alt="Top Languages" 
 />
 <br>
