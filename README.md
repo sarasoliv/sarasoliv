@@ -124,27 +124,6 @@
 
 
 ---
-<br>
-<!-- status do perfil -->
-<img 
-    align="left" 
-    alt="GitHub Stats" 
-    title="GitHub Stats"
-    width="400px" 
-    style="padding-right: 1000px;" 
-    src="https://github-readme-stats.vercel.app/api?username=sarasoliv&theme=jolly&rank_icon=github&show_icons=true&hide_border=true&count_private=true&cache_seconds=1800" 
-    alt="GitHub Stats"
-/>
-<!-- tabela de dias que usei o github -->
-<img 
-    align="left" 
-    alt="GitHub Streaks" 
-    title="GitHub Streaks"
-    width="405px" 
-    style="padding-right: 1000px;" 
-    src="https://streak-stats.demolab.com?user=sarasoliv&theme=jolly&hide_border=true&include_all_commits=true&cache_seconds=1800" 
-    alt="GitHub Streaks"
-/>
 <!-- Linguagens mais usadas em projetos -->
 <img 
     align="center" 
