@@ -1,5 +1,5 @@
 <!-- imagem capa -->
-<img src="https://github.com/user-attachments/assets/157adde2-30ee-48e1-a179-eb708ad3b5df" width="681" height="250" alt="Planeta Neon em Órbita Animada" />
+<img width="1082" height="357" alt="Horizonte Neon e Anel Cósmico" src="https://github.com/user-attachments/assets/adcddd51-5af9-4fc7-ae9c-bd00364f7c38" />
 
 <h2 align="center">
   ✧˚₊· 𝐎𝐢𝐢, 𝐞𝐮 𝐬𝐨𝐮 𝐚 𝐒𝐚𝐫𝐚 ·₊˚✧
