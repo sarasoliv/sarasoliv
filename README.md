@@ -126,7 +126,7 @@ Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas no Centro Un
 ---
 <!-- Linguagens mais usadas em projetos -->
 <img 
-    align="center" 
+    align="left" 
     alt="Top Languages" 
     title="Top Languages"
     width="300px" 
