@@ -9,7 +9,8 @@
 </p>
 </h2>
 
-<img min-width="200px" max-width="200px" width="200px" align="right" alt="uma menina de cabelos pretos e curtos e que usa óculos segurando o planeta saturno" src="https://github.com/user-attachments/assets/80f880eb-0eee-4042-818f-aea21a8e79ec" />
+<img min-width="200px" max-width="200px" width="200px" align="right" alt="uma menina de cabelos pretos e curtos e que usa óculos segurando o planeta saturno" src="https://github.com/user-attachments/assets/ff05bd7f-7270-4689-aaba-c050ba2ba8fa" />
+
 
 <h3 align="left"> 
   <br>
