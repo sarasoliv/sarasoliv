@@ -9,12 +9,12 @@
 </p>
 </h2>
 
-<!-- imagem notebook -->
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="350px" max-width="350px" width="300px" align="right">
+<img min-width="200px" max-width="200px" width="200px" align="right" alt="uma menina de cabelos pretos e curtos e que usa óculos segurando o planeta saturno" src="https://github.com/user-attachments/assets/80f880eb-0eee-4042-818f-aea21a8e79ec" />
 
 <h3 align="left"> 
   <br>
   <br>
+  &nbsp;
   𝑺𝒐𝒃𝒓𝒆 𝒎𝒊𝒎
 </h3>
 
@@ -137,6 +137,10 @@ Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas no Centro Un
 <br>
 <br>
 <br>
+<!-- imagem notebook -->
+<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="350px" max-width="350px" width="300px" align="right">
+
+
 <!-- capa do final -->
 <img 
   src="img/espaco_2.jpg" 
