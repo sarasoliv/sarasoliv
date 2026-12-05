@@ -1,5 +1,5 @@
 <!-- imagem capa -->
-<img src="img/espaco_1.jpg" alt="Ilustração digital larga para banner de perfil do GitHub mostrando ao centro o planeta Saturno inclinado com anéis largos e faixas onduladas em roxo, rosa, laranja e amarelo sobre um céu espacial roxo-escuro com nebulosas, estrelas, pequenos pontos brilhantes e rochas espaciais, além de linhas e pontos que lembram constelações e traços semelhantes a código no canto superior esquerdo. " style="width: 100%; height: 290px; object-fit: cover;" />
+<img src="https://github.com/user-attachments/assets/157adde2-30ee-48e1-a179-eb708ad3b5df" width="681" height="250" alt="Planeta Neon em Órbita Animada" />
 
 <h2 align="center">
   ✧˚₊· 𝐎𝐢𝐢, 𝐞𝐮 𝐬𝐨𝐮 𝐚 𝐒𝐚𝐫𝐚 ·₊˚✧
