@@ -143,10 +143,6 @@ Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas no Centro Un
 
 
 <!-- capa do final -->
-<img 
-  src="img/espaco_2.jpg" 
-  alt="Ilustração digital larga para banner de perfil do GitHub mostrando ao centro o planeta Saturno inclinado com anéis largos e faixas onduladas em roxo, rosa, laranja e amarelo sobre um céu espacial roxo-escuro com nebulosas, estrelas, pequenos pontos brilhantes e rochas espaciais, além de linhas e pontos que lembram constelações e traços semelhantes a código no canto superior esquerdo. " 
-  style="width: 100%; height: 80px; object-fit: cover;" 
-/>
+<img width="1065" height="364" alt="cidade_final" src="https://github.com/user-attachments/assets/720ab2c3-fa03-4d06-9080-4dc679d65d81" />
 
 
