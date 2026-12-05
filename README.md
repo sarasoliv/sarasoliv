@@ -21,7 +21,7 @@
 <p align="left"> 
   <br>
   &nbsp;
-𝖠𝗍𝗎𝖺𝗅𝗆𝖾𝗇𝗍𝖾, 𝗌𝗈𝗎 𝖾𝗌𝗍𝗎𝖽𝖺𝗇𝗍𝖾 𝖽𝖾 𝖠𝗇𝖺́𝗅𝗂𝗌𝖾 𝖾 𝖣𝖾𝗌𝖾𝗇𝗏𝗈𝗅𝗏𝗂𝗆𝖾𝗇𝗍𝗈 𝖽𝖾 𝖲𝗂𝗌𝗍𝖾𝗆𝖺𝗌 𝗇𝗈 𝖢𝖾𝗇𝗍𝗋𝗈 𝖴𝗇𝗂𝗏𝖾𝗋𝗌𝗂𝗍𝖺́𝗋𝗂𝗈 𝖡𝗋𝖺𝗓 𝖢𝗎𝖻𝖺𝗌, 𝖼𝗈𝗇𝗌𝗍𝗋𝗎𝗂𝗇𝖽𝗈 𝗆𝗂𝗇𝗁𝖺 𝗍𝗋𝖺𝗃𝖾𝗍𝗈́𝗋𝗂𝖺 𝗇𝖺 𝖺́𝗋𝖾𝖺 𝖽𝖾 𝖳𝖾𝖼𝗇𝗈𝗅𝗈𝗀𝗂𝖺 𝖽𝖺 𝖨𝗇𝖿𝗈𝗋𝗆𝖺𝖼̧𝖺̃𝗈. 𝖧𝗈𝗃𝖾, 𝗆𝖾𝗎 𝖿𝗈𝖼𝗈 𝖾𝗌𝗍𝖺́ 𝗇𝗈 𝖽𝖾𝗌𝖾𝗇𝗏𝗈𝗅𝗏𝗂𝗆𝖾𝗇𝗍𝗈 𝖥𝗎𝗅𝗅 𝖲𝗍𝖺𝖼𝗄 𝖾 𝗇𝖺 𝖺́𝗋𝖾𝖺 𝖽𝖾 𝖣𝖺𝖽𝗈𝗌, 𝖺𝗅𝖾́𝗆 𝖽𝗈 𝖺𝗉𝗋𝗂𝗆𝗈𝗋𝖺𝗆𝖾𝗇𝗍𝗈 𝖼𝗈𝗇𝗍𝗂́𝗇𝗎𝗈 𝖽𝖺𝗌 𝗆𝗂𝗇𝗁𝖺𝗌 𝗌𝗈𝖿𝗍 𝗌𝗄𝗂𝗅𝗅𝗌 𝖾 𝖽𝖺 𝗉𝗋𝖺́𝗍𝗂𝖼𝖺 𝖽𝖾 𝗆𝖾𝗍𝗈𝖽𝗈𝗅𝗈𝗀𝗂𝖺𝗌 𝖺́𝗀𝖾𝗂𝗌, 𝖼𝗈𝗆𝗈 𝖪𝖺𝗇𝖻𝖺𝗇 𝖾 𝖲𝖼𝗋𝗎𝗆, 𝗉𝖺𝗋𝖺 𝗈𝗋𝗀𝖺𝗇𝗂𝗓𝖺𝗋 𝗉𝗋𝗈𝗃𝖾𝗍𝗈𝗌 𝖾 𝖾𝗇𝗍𝗋𝖾𝗀𝖺𝗋 𝗌𝗈𝗅𝗎𝖼̧𝗈̃𝖾𝗌 𝖼𝗈𝗆 𝖾𝖿𝗂𝖼𝗂𝖾̂𝗇𝖼𝗂𝖺.
+Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Braz Cubas, construindo minha trajetória na área de Tecnologia da Informação. Hoje, meu foco está no desenvolvimento Full Stack e na área de Dados, além do aprimoramento contínuo das minhas soft skills e da prática de metodologias ágeis, como Kanban e Scrum, para organizar projetos e entregar soluções com eficiência.
   <br>
   <br>
   <br>
@@ -129,7 +129,7 @@
     align="center" 
     alt="Top Languages" 
     title="Top Languages"
-    width="445px" 
+    width="300px" 
     style="padding-right: 1000px;" 
     src="https://github-stats-extended.vercel.app/api/top-langs?username=sarasoliv&layout=compact&langs_count=5&theme=jolly" 
     alt="Top Languages" 
