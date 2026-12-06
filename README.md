@@ -125,6 +125,7 @@ Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas no Centro Un
 
 
 ---
+<br>
 <!-- Linguagens mais usadas em projetos -->
 <img 
     align="left" 
@@ -135,19 +136,6 @@ Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas no Centro Un
     src="https://github-stats-extended.vercel.app/api/top-langs?username=sarasoliv&layout=compact&langs_count=5&theme=jolly" 
     alt="Top Languages" 
 />
-<br>
-<br>
-<br>
+
 <!-- imagem notebook -->
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="350px" max-width="350px" width="300px" align="right">
-
-
-<!-- capa do final -->
-<img width="2149" height="90" alt="Céu Estrelado Neon Retrô Futurista" src="https://github.com/user-attachments/assets/464af98b-14d0-4ed8-98a9-bbf7dfadf52e" />
-
-
-
-
-
-
-
