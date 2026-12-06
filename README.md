@@ -143,6 +143,11 @@ Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas no Centro Un
 
 
 <!-- capa do final -->
-<img width="1082" height="182" alt="cidade_final" src="https://github.com/user-attachments/assets/720ab2c3-fa03-4d06-9080-4dc679d65d81" />
+<img width="2149" height="90" alt="Céu Estrelado Neon Retrô Futurista" src="https://github.com/user-attachments/assets/464af98b-14d0-4ed8-98a9-bbf7dfadf52e" />
+
+
+
+
+
 
 
